@@ -1,0 +1,33 @@
+spring:
+  application:
+    name: cash-management
+  jackson:
+    default-property-inclusion: non_null
+    serialization:
+      write-dates-as-timestamps: false
+
+server:
+  port: 8083
+  error:
+    include-stacktrace: never
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info
+  endpoint:
+    health:
+      probes:
+        enabled: true
+
+springdoc:
+  swagger-ui:
+    path: /swagger-ui.html
+
+aurenor:
+  cash:
+    # stub: run standalone with synthetic balances; live: call core-ledger and payments-hub
+    integrations: stub
+    ledger-url: http://localhost:8081
+    payments-url: http://localhost:8080

@@ -1,0 +1,37 @@
+version: 2
+updates:
+  - package-ecosystem: maven
+    directory: /
+    schedule:
+      interval: weekly
+      day: monday
+    open-pull-requests-limit: 5
+    labels: [dependencies, "area:build"]
+    groups:
+      spring-boot:
+        patterns: ["org.springframework.boot*"]
+    ignore:
+      # Major framework upgrades are planned migrations with their own issue and review
+      # (Spring Boot 4 / springdoc 3), not automatic bumps. Security updates are not affected.
+      - dependency-name: "org.springframework.boot:*"
+        update-types: ["version-update:semver-major"]
+      - dependency-name: "org.springdoc:*"
+        update-types: ["version-update:semver-major"]
+
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
+    labels: [dependencies, "area:ci"]
+
+  - package-ecosystem: docker
+    directory: /
+    schedule:
+      interval: weekly
+    labels: [dependencies, "area:build"]
+    ignore:
+      # Images stay on the Java 21 LTS line, matching <java.version> in pom.xml.
+      - dependency-name: "eclipse-temurin"
+        update-types: ["version-update:semver-major"]
+      # The builder image's Java version is in its tag suffix (3.9-eclipse-temurin-21), so it is updated by hand.
+      - dependency-name: "maven"

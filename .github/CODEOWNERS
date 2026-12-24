@@ -1,0 +1,10 @@
+# Every change needs a human code owner's approval. Agents can open PRs; they cannot approve them.
+*                                                      @harisri-sanjanan5
+
+# Matching client money, moving balances and paying out: treasury operations sign-off as well.
+/src/main/java/com/aurenor/cash/virtualaccount/        @harisri-sanjanan5
+/src/main/java/com/aurenor/cash/sweep/                 @harisri-sanjanan5
+/src/main/java/com/aurenor/cash/bulk/                  @harisri-sanjanan5
+
+/.github/                                              @harisri-sanjanan5
+/AGENTS.md                                             @harisri-sanjanan5

@@ -1,0 +1,8 @@
+[
+  {"id": "IN-1001", "beneficiaryAccount": "8800500012", "amount": 1250.00, "currency": "USD",
+   "valueDate": "2026-12-21", "remitterName": "Halverson Grocers LLC", "remittanceReference": "INV-1184"},
+  {"id": "IN-1002", "beneficiaryAccount": "8800500022", "amount": 980.00, "currency": "USD",
+   "valueDate": "2026-12-21", "remitterName": "Marrowfield Logistics", "remittanceReference": "Typo in VA number"},
+  {"id": "IN-1003", "beneficiaryAccount": "8809999999", "amount": 75.00, "currency": "USD",
+   "valueDate": "2026-12-21", "remitterName": "Unknown remitter", "remittanceReference": "No such VA"}
+]

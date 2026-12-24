@@ -1,0 +1,8 @@
+[
+  {"id": "IRL-ZBA-1", "clientId": "CUST-1005", "headerAccount": "4001002005", "participantAccount": "4001002305",
+   "type": "ZERO_BALANCE"},
+  {"id": "IRL-ZBA-2", "clientId": "CUST-1005", "headerAccount": "4001002005", "participantAccount": "4001002405",
+   "type": "ZERO_BALANCE"},
+  {"id": "IRL-TBA-1", "clientId": "CUST-1005", "headerAccount": "4001002005", "participantAccount": "4001002505",
+   "type": "TARGET_BALANCE", "targetBalance": 25000.00}
+]
